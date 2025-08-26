@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\Jenkins_Projects\\UserManagementAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{120768CC-ED87-4F8E-9563-8DD07C53A310}|UserManagementAPI\\UserManagementAPI.csproj|d:\\jenkins_projects\\usermanagementapi\\usermanagementapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{120768CC-ED87-4F8E-9563-8DD07C53A310}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{11348ADB-3A15-46D1-87AF-1481A4232B34}|UserManagementAPITest\\UserManagementAPITest.csproj|d:\\jenkins_projects\\usermanagementapi\\usermanagementapitest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{11348ADB-3A15-46D1-87AF-1481A4232B34}|UserManagementAPITest\\UserManagementAPITest.csproj|solutionrelative:usermanagementapitest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{120768CC-ED87-4F8E-9563-8DD07C53A310}|UserManagementAPI\\UserManagementAPI.csproj|d:\\jenkins_projects\\usermanagementapi\\usermanagementapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{120768CC-ED87-4F8E-9563-8DD07C53A310}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{120768CC-ED87-4F8E-9563-8DD07C53A310}|UserManagementAPI\\UserManagementAPI.csproj|d:\\jenkins_projects\\usermanagementapi\\usermanagementapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +46,7 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "Name": "ST:16:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
               "$type": "Bookmark",
@@ -54,30 +54,30 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:16:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "UnitTest1.cs",
               "DocumentMoniker": "D:\\Jenkins_Projects\\UserManagementAPI\\UserManagementAPITest\\UnitTest1.cs",
               "RelativeDocumentMoniker": "UserManagementAPITest\\UnitTest1.cs",
               "ToolTip": "D:\\Jenkins_Projects\\UserManagementAPI\\UserManagementAPITest\\UnitTest1.cs",
               "RelativeToolTip": "UserManagementAPITest\\UnitTest1.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-26T07:00:03.304Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Dockerfile",
               "DocumentMoniker": "D:\\Jenkins_Projects\\UserManagementAPI\\UserManagementAPI\\Dockerfile",
               "RelativeDocumentMoniker": "UserManagementAPI\\Dockerfile",
               "ToolTip": "D:\\Jenkins_Projects\\UserManagementAPI\\UserManagementAPI\\Dockerfile",
               "RelativeToolTip": "UserManagementAPI\\Dockerfile",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-08-26T06:56:13.831Z",
               "EditorCaption": ""
@@ -92,8 +92,7 @@
               "RelativeToolTip": "UserManagementAPI\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T06:55:40.682Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-26T06:55:40.682Z"
             },
             {
               "$type": "Document",
@@ -105,8 +104,7 @@
               "RelativeToolTip": "UserManagementAPI\\Controllers\\UserController.cs",
               "ViewState": "AgIAACcAAAAAAAAAAADwv0AAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T06:54:53.332Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-26T06:54:53.332Z"
             }
           ]
         },
